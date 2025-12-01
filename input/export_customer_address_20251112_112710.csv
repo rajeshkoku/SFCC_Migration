@@ -1,0 +1,34 @@
+_website,_email,_entity_id,prefix,firstname,middlename,lastname,suffix,company,street,city,country_id,region,region_id,postcode,telephone,fax,vat_id,vat_is_valid,vat_request_id,vat_request_date,vat_request_success,gstin,zoho_id,is_billing,books_shipping_address_id,books_billing_address_id,is_save,shipping_address_type,entity_name,is_active,credit_db_id,_address_default_billing_,_address_default_shipping_
+teststore,test2@gmail.com,4,,Ashish,,Ashish,,,Marol,Mumbai,IN,Maharashtra,1765,400034,7340174549,,,,,,,27AABCU9603R1ZN,4.89577000000782E+017,0,6763536535362,,1,,,1,,,1
+teststore,test3@gmail.com,7,,Ashish,,Ashish,,,Marol,Mumbai,IN,Maharashtra,1765,400034,7340174549,,,,,,,27AABCU9603R1ZN,4.89577000000782E+017,0,6763536535362,,1,,,1,,,1
+teststore,test1@gmail.com,10,,Ashish,,Ashish,,,Marol,Mumbai,IN,Maharashtra,1765,400034,7340174549,,,,,,,27AABCU9603R1ZN,4.89577000000782E+017,0,6763536535362,,1,,,1,,,1
+teststore,test4@gmail.com,13,,PS,,TCR,,,St. Thomas College Raod,Thrissur,IN,Kerala,1756,680001,9000000001,,,,,,,,,0,,,1,,,1,,,1
+teststore,test9@gmail.com,16,,Ashish,,Ashish,,,Marol,Mumbai,IN,Maharashtra,1765,400034,7340174549,,,,,,,27AABCU9603R1ZN,4.89577000000782E+017,0,6763536535362,,1,,,1,,,1
+teststore,test4@gmail.com,19,,Ashish,,Ashish,,,Marol,Mumbai,IN,Maharashtra,1765,400034,7340174549,,,,,,,27AABCU9603R1ZN,4.89577000000782E+017,0,6763536535362,,1,,,1,,,1
+teststore,test5@gmail.com,22,,Ashish,,Ashish,,,Marol,Ahmedabad,IN,Gujarat,1738,380013,7340174549,,,,,,,27AABCU9603R1ZN,4.89577000000782E+017,0,,,1,,,1,,1,1
+teststore,test10@gmail.com,25,,Ashish,,Ashish,,,Marol,Ahmedabad,IN,Gujarat,1738,380013,7340174549,,,,,,,27AABCU9603R1ZN,4.89577000000782E+017,0,,,1,,,1,,1,1
+teststore,test6@gmail.com,28,,Ashish,,Ashish,,,Marol,Mumbai,IN,Maharashtra,1765,400034,7340174549,,,,,,,27AABCU9603R1ZN,4.89577000000785E+017,0,,,1,,,1,,1,1
+teststore,test11@gmail.com,31,,Ashish,,Ashish,,,Marol,Mumbai,IN,Maharashtra,1765,400034,7340174549,,,,,,,27AABCU9603R1ZN,4.89577000000785E+017,0,,,1,,,1,,1,1
+teststore,test12@gmail.com,34,,Keval,,Patel,,,Marol,Mumbai,IN,Maharashtra,1765,400068,7340174546,,,,,,,27AMHPK3146J1ZX,4.89577000000956E+017,0,,,1,,,1,,1,1
+teststore,test13@gmail.com,37,,Demo,,contactB,,,A-4 2nd Floor Sarvodaya Enclave,Delhi,IN,Delhi,1732,560103,7340174544,,,,,,,07AABCU9603R1ZP,4.89577000000931E+017,0,,,1,,,1,,1,1
+teststore,test14@gmail.com,40,,Ashish,,Ashish,,,Marol,Mumbai,IN,Maharashtra,1765,400034,7340174549,,,,,,,27AABCU9603R1ZN,4.89577000000782E+017,0,,,1,,,1,,1,1
+teststore,test112@gmail.com,43,,Ashish,,Ashish,,,Marol,Mumbai,IN,Maharashtra,1765,400034,7340174549,,,,,,,27AABCU9603R1ZN,4.89577000000782E+017,0,,,1,,,1,,,
+teststore,test112@gmail.com,49,,Ashish,,Ashish,,,Marol,Mumbai,IN,Maharashtra,1765,400034,7340174549,,,,,,,27AABCU9603R1ZN,4.89577000000781E+017,0,,,1,,,1,,,
+teststore,test112@gmail.com,55,,Ashish3,,Ashish3,,,Marol,Mumbai,IN,Maharashtra,1765,400034,7340174549,,,,,,,27AABCU9603R1ZN,4.89577000000783E+017,0,,,1,,,1,,1,1
+teststore,test14@gmail.com,58,,Ashish3,,Ashish3,,,Marol,Mumbai,IN,Maharashtra,1765,400034,7340174549,,,,,,,27AABCU9603R1ZN,4.89577000000783E+017,0,,,1,,,1,,1,1
+teststore,test15@gmail.com,61,,BizDemo,,Contact,,,A-4 2nd Floor Sarvodaya Enclave,Delhi,IN,Delhi,1732,560103,56454228900,,,,,,,07AABCU9603R1ZP,4.89577000000932E+017,0,,,1,,,1,,,
+teststore,testrun1@gmail.com,64,,Ashish,,Dahaghane,,,Link Road,Mumbai,IN,Maharashtra,1765,400059,7340174867,,,,,,,27AMHPK3146J1ZX,4.89577000000958E+017,0,5465676545546789,,1,,,1,,1,
+teststore,test16@gmail.com,67,,Neha,,Bajaj,,,Marol,Mumbai,IN,Maharashtra,1765,400034,1111222212,,,,,,,27AABCU9603R1ZN,1111111111,0,,,1,,,1,,,
+teststore,test115@gmail.com,73,,Neha,,Bajaj,,,Marol,Mumbai,IN,Maharashtra,1765,400034,1111222212,,,,,,,27AABCU9603R1ZN,1111111111,0,,,1,,,1,,,
+teststore,test16@gmail.com,76,,Neha,,Bajaj,,,Marol,Delhi,IN,Delhi,1732,400034,1111222456,,,,,,,27AABCU9603R1ZN,1111111112,0,,,1,,,1,,1,1
+teststore,test115@gmail.com,82,,Swati,,Ghildiyal,,,Marol,Mumbai,IN,Maharashtra,1765,400034,1111222212,,,,,,,27AABCU9603R1ZN,1111111112,0,,,1,,,1,,1,1
+teststore,test17@gmail.com,85,,Site,,Contact,,,A-4 2nd Floor Sarvodaya Enclave,Bangalore,IN,Karnataka,1753,565456,73401745674,,,,,,,07AABCU9603R1ZP,4.89577000001033E+017,0,,,1,,,1,,,
+teststore,test17@gmail.com,88,,Ab,,Birla,,,"#112, Wing 1, DSR",Delhi,IN,Delhi,1732,100023,73401745674,,,,,,,,,0,,,1,,,1,,,
+teststore,testrun1@gmail.com,91,,Ashish,,Dahaghane,,,Mall Road,Mumbai,IN,Maharashtra,1765,400058,7340174867,,,,,,,27AMHPK3146J1ZX,4.89577000000958E+017,1,,5465676545678765,1,,,1,,,
+teststore,testrun1@gmail.com,109,,Ashish,,Dahaghane,,,Blue Lane,Andheri,IN,Andhra Pradesh,1708,400076,8523697412,,,,,,,18AABCU9603R1ZM,4.89577000001114E+017,0,1.34242700000032E+018,,1,,,1,,,
+teststore,test18@gmail.com,112,,Ashish,,Dahaghane,,,2-Shipping Link Road,Mumbai,IN,Maharashtra,1765,400059,7340174867,,,,,,,27AMHPK3146J1ZX,4.89577000000958E+017,0,5465676545546789,,1,,,1,,,1
+teststore,test18@gmail.com,115,,Ashish,,Dahaghane,,,2-Billing Mall Road,Mumbai,IN,Maharashtra,1765,400058,7340174867,,,,,,,27AMHPK3146J1ZX,4.89577000000958E+017,1,,5465676545678765,1,,,1,,1,
+teststore,test19@gmail.com,118,,Ashish,,Dahaghane,,,2-Shipping Link Road,Mumbai,IN,Maharashtra,1765,400059,7340174867,,,,,,,27AMHPK3146J1ZX,,0,5465676545546789,,1,,,1,,,1
+teststore,test19@gmail.com,121,,Ashish,,Dahaghane,,,2-Billing Mall Road,Mumbai,IN,Maharashtra,1765,400058,7340174867,,,,,,,27AMHPK3146J1ZX,,1,,5465676545678765,1,,,1,,1,
+teststore,test17@gmail.com,124,,Ashish,,Dahaghane,,,Andheri Shipping,Banglore,IN,Karnataka,1753,400076,7340176867,,,,,,,27AAACC4175D1ZY,4.89577000001146E+017,0,1.34242700000032E+018,,1,,,1,,,1
+teststore,test17@gmail.com,127,,Ashish,,Dahaghane,,,Andheri Billing,Mumbai,IN,Maharashtra,1765,400078,7340176867,,,,,,,27AAACC4175D1ZY,4.89577000001146E+017,1,,1.34242700000032E+018,1,,,1,,1,

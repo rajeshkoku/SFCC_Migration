@@ -1,0 +1,373 @@
+{
+  "mappings": {
+    "email": {
+      "target": "profile.email",
+      "score": 0.995,
+      "approved": true
+    },
+    "_website": {
+      "target": "custom-attributes.website",
+      "score": 0.95,
+      "approved": true
+    },
+    "_store": {
+      "target": "custom-attributes.store",
+      "score": 0.95,
+      "approved": true
+    },
+    "website_id": {
+      "target": "custom-attributes.website_id",
+      "score": 0.95,
+      "approved": true
+    },
+    "store_id": {
+      "target": "custom-attributes.store_id",
+      "score": 0.95,
+      "approved": true
+    },
+    "created_in": {
+      "target": "custom-attributes.created_in",
+      "score": 0.95,
+      "approved": true
+    },
+    "prefix": {
+      "target": "profile.title",
+      "score": 1.0,
+      "approved": true
+    },
+    "firstname": {
+      "target": "profile.first-name",
+      "score": 0.98,
+      "approved": true
+    },
+    "middlename": {
+      "target": "profile.second-name",
+      "score": 1.0,
+      "approved": true
+    },
+    "lastname": {
+      "target": "profile.last-name",
+      "score": 0.98,
+      "approved": true
+    },
+    "suffix": {
+      "target": "custom-attributes.suffix",
+      "score": 0.5,
+      "approved": true
+    },
+    "group_id": {
+      "target": "customer-groups.customer-group.group-id",
+      "score": 1.0,
+      "approved": true
+    },
+    "dob": {
+      "target": "profile.birthday",
+      "score": 0.98,
+      "approved": true
+    },
+    "password_hash": {
+      "target": "custom-attributes.password_hash",
+      "score": 1.0,
+      "approved": true
+    },
+    "rp_token": {
+      "target": "custom-attributes.rp_token",
+      "score": 1.0,
+      "approved": true
+    },
+    "rp_token_created_at": {
+      "target": "custom-attributes.rp_token_created_at",
+      "score": 0.95,
+      "approved": true
+    },
+    "taxvat": {
+      "target": "custom-attributes.taxvat",
+      "score": 0.95,
+      "approved": true
+    },
+    "confirmation": {
+      "target": "custom-attributes.confirmation",
+      "score": 0.5,
+      "approved": true
+    },
+    "created_at": {
+      "target": "profile.creation-date",
+      "score": 1.0,
+      "approved": true
+    },
+    "gender": {
+      "target": "profile.gender",
+      "score": 1.0,
+      "approved": true
+    },
+    "disable_auto_group_change": {
+      "target": "custom-attributes.disable_auto_group_change",
+      "score": 0.95,
+      "approved": true
+    },
+    "updated_at": {
+      "target": "profile.last-visit-time",
+      "score": 1.0,
+      "approved": true
+    },
+    "failures_num": {
+      "target": "custom-attributes.failures_num",
+      "score": 0.95,
+      "approved": true
+    },
+    "first_failure": {
+      "target": "custom-attributes.first_failure",
+      "score": 0.95,
+      "approved": true
+    },
+    "lock_expires": {
+      "target": "custom-attributes.lock_expires",
+      "score": 0.5,
+      "approved": true
+    },
+    "reward_update_notification": {
+      "target": "custom-attributes.reward_update_notification",
+      "score": 0.95,
+      "approved": true
+    },
+    "reward_warning_notification": {
+      "target": "custom-attributes.reward_warning_notification",
+      "score": 0.95,
+      "approved": true
+    },
+    "mobile_no": {
+      "target": "profile.phone-mobile",
+      "score": 1.0,
+      "approved": true
+    },
+    "zoho_id": {
+      "target": "custom-attributes.zoho_id",
+      "score": 0.95,
+      "approved": true
+    },
+    "countryreg": {
+      "target": "custom-attributes.countryreg",
+      "score": 0.7,
+      "approved": true
+    },
+    "customer_mobile": {
+      "target": "profile.phone-mobile",
+      "score": 1.0,
+      "approved": true
+    },
+    "buyer_desk_id": {
+      "target": "custom-attributes.buyer_desk_id",
+      "score": 0.85,
+      "approved": true
+    },
+    "departments": {
+      "target": "custom-attributes.departments",
+      "score": 0.5,
+      "approved": true
+    },
+    "buyer_contact_key": {
+      "target": "custom-attributes.buyer_contact_key",
+      "score": 0.5,
+      "approved": true
+    },
+    "password": {
+      "target": "credentials.password",
+      "score": 0.98,
+      "approved": true
+    },
+    "_entity_id": {
+      "target": "custom-attributes.entity_id",
+      "score": 0.85,
+      "approved": true
+    },
+    "company": {
+      "target": "profile.company-name",
+      "score": 1.0,
+      "approved": true
+    },
+    "street": {
+      "target": "addresses.address.address1",
+      "score": 0.8,
+      "approved": true
+    },
+    "city": {
+      "target": "addresses.address.city",
+      "score": 0.8,
+      "approved": true
+    },
+    "country_id": {
+      "target": "addresses.address.country-code",
+      "score": 0.8,
+      "approved": true
+    },
+    "region": {
+      "target": "addresses.address.state-code",
+      "score": 0.8,
+      "approved": true
+    },
+    "region_id": {
+      "target": "addresses.address.state-code",
+      "score": 0.8,
+      "approved": true
+    },
+    "postcode": {
+      "target": "addresses.address.postal-code",
+      "score": 0.8,
+      "approved": true
+    },
+    "telephone": {
+      "target": "addresses.address.phone",
+      "score": 0.8,
+      "approved": true
+    },
+    "fax": {
+      "target": "custom-attributes.fax",
+      "score": 0.5,
+      "approved": true
+    },
+    "vat_id": {
+      "target": "custom-attributes.vat_id",
+      "score": 0.85,
+      "approved": true
+    },
+    "vat_is_valid": {
+      "target": "custom-attributes.vat_is_valid",
+      "score": 0.85,
+      "approved": true
+    },
+    "vat_request_id": {
+      "target": "custom-attributes.vat_request_id",
+      "score": 0.85,
+      "approved": true
+    },
+    "vat_request_date": {
+      "target": "custom-attributes.vat_request_date",
+      "score": 0.5,
+      "approved": true
+    },
+    "vat_request_success": {
+      "target": "custom-attributes.vat_request_success",
+      "score": 0.5,
+      "approved": true
+    },
+    "gstin": {
+      "target": "custom-attributes.gstin",
+      "score": 0.5,
+      "approved": true
+    },
+    "is_billing": {
+      "target": "custom-attributes.is_billing",
+      "score": 0.5,
+      "approved": true
+    },
+    "books_shipping_address_id": {
+      "target": "custom-attributes.books_shipping_address_id",
+      "score": 0.85,
+      "approved": true
+    },
+    "books_billing_address_id": {
+      "target": "custom-attributes.books_billing_address_id",
+      "score": 0.85,
+      "approved": true
+    },
+    "is_save": {
+      "target": "custom-attributes.is_save",
+      "score": 0.5,
+      "approved": true
+    },
+    "shipping_address_type": {
+      "target": "custom-attributes.shipping_address_type",
+      "score": 0.7,
+      "approved": true
+    },
+    "entity_name": {
+      "target": "custom-attributes.entity_name",
+      "score": 0.5,
+      "approved": true
+    },
+    "is_active": {
+      "target": "custom-attributes.is_active",
+      "score": 0.5,
+      "approved": true
+    },
+    "credit_db_id": {
+      "target": "custom-attributes.credit_db_id",
+      "score": 0.85,
+      "approved": true
+    },
+    "_address_default_billing_": {
+      "target": "custom-attributes._address_default_billing_",
+      "score": 0.7,
+      "approved": true
+    },
+    "_address_default_shipping_": {
+      "target": "custom-attributes._address_default_shipping_",
+      "score": 0.7,
+      "approved": true
+    }
+  },
+  "moved_to_custom_attributes": {},
+  "mapping_sources": {
+    "email": [],
+    "_website": [],
+    "_store": [],
+    "website_id": [],
+    "store_id": [],
+    "created_in": [],
+    "prefix": [],
+    "firstname": [],
+    "middlename": [],
+    "lastname": [],
+    "suffix": [],
+    "group_id": [],
+    "dob": [],
+    "password_hash": [],
+    "rp_token": [],
+    "rp_token_created_at": [],
+    "taxvat": [],
+    "confirmation": [],
+    "created_at": [],
+    "gender": [],
+    "disable_auto_group_change": [],
+    "updated_at": [],
+    "failures_num": [],
+    "first_failure": [],
+    "lock_expires": [],
+    "reward_update_notification": [],
+    "reward_warning_notification": [],
+    "mobile_no": [],
+    "zoho_id": [],
+    "countryreg": [],
+    "customer_mobile": [],
+    "buyer_desk_id": [],
+    "departments": [],
+    "buyer_contact_key": [],
+    "password": [],
+    "_entity_id": [],
+    "company": [],
+    "street": [],
+    "city": [],
+    "country_id": [],
+    "region": [],
+    "region_id": [],
+    "postcode": [],
+    "telephone": [],
+    "fax": [],
+    "vat_id": [],
+    "vat_is_valid": [],
+    "vat_request_id": [],
+    "vat_request_date": [],
+    "vat_request_success": [],
+    "gstin": [],
+    "is_billing": [],
+    "books_shipping_address_id": [],
+    "books_billing_address_id": [],
+    "is_save": [],
+    "shipping_address_type": [],
+    "entity_name": [],
+    "is_active": [],
+    "credit_db_id": [],
+    "_address_default_billing_": [],
+    "_address_default_shipping_": []
+  }
+}

@@ -1,0 +1,50 @@
+# --------------------------------------
+# Core data & configuration
+# --------------------------------------
+pandas>=2.1.0
+numpy>=1.25.0
+pyyaml>=6.0
+python-dateutil>=2.8.2
+
+# --------------------------------------
+# XML validation / parsing
+# --------------------------------------
+xmlschema>=2.4.0
+lxml>=4.9.3
+
+# --------------------------------------
+# HTTP / WebDAV
+# --------------------------------------
+requests>=2.31.0
+
+# --------------------------------------
+# Data cleanup / validation helpers
+# --------------------------------------
+phonenumbers>=8.12.54
+
+# --------------------------------------
+# AI & Semantic Similarity (your actual working stack)
+# NOTE: sentence-transformers can run WITHOUT torch in your usage pattern.
+# --------------------------------------
+sentence-transformers>=2.2.2
+transformers>=4.40.0
+tokenizers>=0.13.3
+safetensors>=0.3.1
+scikit-learn>=1.3.0
+scipy>=1.10.0
+
+# --------------------------------------
+# Optional: Cloud AI fallback
+# --------------------------------------
+openai>=1.2.0
+
+# --------------------------------------
+# Optional: Local LLM connector (Mistral/Ollama)
+# --------------------------------------
+ollama>=0.1.6
+
+# --------------------------------------
+# Packaging helpers
+# --------------------------------------
+setuptools>=68.0.0
+wheel>=0.41.0

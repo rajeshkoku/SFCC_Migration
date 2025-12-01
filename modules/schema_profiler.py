@@ -1,0 +1,21 @@
+def extract_sfcc_fields(xsd_path=None, obj_cfg=None):
+    return [
+        "profile.first-name",
+        "profile.second-name",
+        "profile.last-name",
+        "profile.email",
+        "credentials.login",
+        "credentials.password",
+        "profile.gender",
+        "profile.birthday",
+        "profile.phone-mobile",
+        "profile.company-name",
+        "profile.title",
+        "addresses.address.address1",
+        "addresses.address.city",
+        "addresses.address.postal-code",
+        "addresses.address.state-code",
+        "addresses.address.country-code",
+        "addresses.address.phone",
+        "customer-groups.customer-group.group-id",
+    ]

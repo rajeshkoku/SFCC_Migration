@@ -1,0 +1,89 @@
+object_type: customers
+
+# --- XSD reference ---
+xsd: ./schemas/customer.xsd
+
+# --- XML structure ---
+root: customers
+record_tag: customer
+namespace: "http://www.demandware.com/xml/impex/customer/2006-10-31"
+
+# --- Key identification ---
+key_field: email          # fallback to profile email if absent
+key_attr: customer-no
+
+# --- Field group ordering (respects customer.xsd sequence) ---
+preferred_top_order:
+  - credentials
+  - profile
+  - external-profiles
+  - addresses
+  - customer-groups
+  - note
+  - global-party-id
+
+# --- Profile element order (inside <profile>) ---
+profile_order:
+  - salutation
+  - title
+  - first-name
+  - second-name
+  - last-name
+  - suffix
+  - company-name
+  - job-title
+  - email
+  - phone-home
+  - phone-mobile
+  - birthday
+  - gender
+  - creation-date
+  - last-login-time
+  - last-visit-time
+  - custom-attributes
+
+# --- Address element order (inside <addresses><address>) ---
+address_order:
+  - address1
+  - address2
+  - suite
+  - postbox
+  - city
+  - postal-code
+  - state-code
+  - country-code
+  - phone
+  - custom-attributes
+
+# --- Explicit parent hints for fields ---
+# These guide xml_generator to place elements in the correct container
+parent_map:
+  login: credentials
+  password: credentials
+  email: profile
+  first-name: profile
+  second-name: profile
+  last-name: profile
+  birthday: profile
+  gender: profile
+  address1: addresses.address
+  address2: addresses.address
+  city: addresses.address
+  postal-code: addresses.address
+  state-code: addresses.address
+  country-code: addresses.address
+  phone-home: addresses.address
+  phone-mobile: addresses.address
+  group-assignment: customer-groups
+  customer-group-id: customer-groups
+
+# --- Custom attribute behavior ---
+custom_attribute_prefix: "custom-attribute:"   # mapping targets prefixed with this go under <custom-attributes>
+custom_attribute_tag: custom-attribute
+custom_attribute_container: custom-attributes
+
+# --- Notes ---
+#  - Any unmapped source field automatically becomes a <custom-attribute attribute-id="..."> under <profile>.
+#  - XSD order is fetched dynamically at runtime for validation consistency.
+#  - gender, birthday, and date fields will be normalized via transforms (gender_map, date_ymd).
+#  - For other objects (catalog, pricebook, etc.), a similar structure applies—just update root, record_tag, and namespace.

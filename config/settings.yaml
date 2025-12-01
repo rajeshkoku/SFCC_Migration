@@ -1,0 +1,39 @@
+object_type: "customers"
+
+data_source:
+  # Accept either input_files (list) or input_file single string
+  input_files:
+    - "./input/customer_sample.csv"
+    - "./input/export_customer_address_*.csv"
+  key_field: "email"
+  auto_customer_start: 1
+
+sfcc:
+  webdav:
+    url: "https://zzkg-004.dx.commercecloud.salesforce.com"
+    path: "/on/demandware.servlet/webdav/Sites/IMPEX/src/feeds/customers/"
+    username: ""
+    password: ""
+
+  objects:
+    customers:
+      xsd: "./schemas/customer.xsd"
+      root: "customers"
+      record_tag: "customer"
+      namespace: "http://www.demandware.com/xml/impex/customer/2006-10-31"
+      key_field: "email"
+      key_attr: "customer-no"
+      auto_increment: true
+
+ai:
+  method: "embeddings"          # "heuristic" or "embeddings"
+  embeddings_model: "all-MiniLM-L6-v2"
+  confidence_threshold: 0.75
+  use_ollama: false
+  ollama_model: ""               # if using ollama, set model name here
+
+generate_system_object_manifest:
+  enabled: true
+  mappings_glob: "config/mappings/*_mapping_final.json"
+  out: "output/metadata_system_attributes.xml"
+  merge_existing: true

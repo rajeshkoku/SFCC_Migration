@@ -1,0 +1,485 @@
+{
+  "mappings": {
+    "email": {
+      "target": "profile.email",
+      "score": 0.995,
+      "explanation": "keyword exact match -> profile.email"
+    },
+    "_website": {
+      "target": "custom-attributes.website",
+      "score": 0.95,
+      "explanation": "small set of distinct short values -> custom attribute (enum-like)"
+    },
+    "_store": {
+      "target": "custom-attributes.store",
+      "score": 0.95,
+      "explanation": "small set of distinct short values -> custom attribute (enum-like)"
+    },
+    "website_id": {
+      "target": "customer-groups.customer-group.group-id",
+      "score": 0.25,
+      "candidates": [
+        {
+          "target": "customer-groups.customer-group.group-id",
+          "score": 0.25
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "store_id": {
+      "target": "customer-groups.customer-group.group-id",
+      "score": 0.25,
+      "candidates": [
+        {
+          "target": "customer-groups.customer-group.group-id",
+          "score": 0.25
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "created_in": {
+      "target": "custom-attributes.created_in",
+      "score": 0.95,
+      "explanation": "small set of distinct short values -> custom attribute (enum-like)"
+    },
+    "prefix": {
+      "target": "custom-attributes.prefix",
+      "score": 0.5,
+      "explanation": "fallback: custom attribute"
+    },
+    "firstname": {
+      "target": "profile.first-name",
+      "score": 0.98,
+      "explanation": "keyword exact match -> profile.first-name"
+    },
+    "middlename": {
+      "target": "custom-attributes.middlename",
+      "score": 0.5,
+      "explanation": "fallback: custom attribute"
+    },
+    "lastname": {
+      "target": "profile.last-name",
+      "score": 0.98,
+      "explanation": "keyword exact match -> profile.last-name"
+    },
+    "suffix": {
+      "target": "custom-attributes.suffix",
+      "score": 0.5,
+      "explanation": "fallback: custom attribute"
+    },
+    "group_id": {
+      "target": "customer-groups.customer-group.group-id",
+      "score": 0.25,
+      "candidates": [
+        {
+          "target": "customer-groups.customer-group.group-id",
+          "score": 0.25
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "dob": {
+      "target": "profile.birthday",
+      "score": 0.98,
+      "explanation": "keyword exact match -> profile.birthday"
+    },
+    "password_hash": {
+      "target": "credentials.password",
+      "score": 0.98,
+      "explanation": "keyword exact match -> credentials.password"
+    },
+    "rp_token": {
+      "target": "profile.phone-mobile",
+      "score": 0.9,
+      "explanation": "values look like phone numbers"
+    },
+    "rp_token_created_at": {
+      "target": "custom-attributes.rp_token_created_at",
+      "score": 0.95,
+      "explanation": "small set of distinct short values -> custom attribute (enum-like)"
+    },
+    "taxvat": {
+      "target": "custom-attributes.taxvat",
+      "score": 0.95,
+      "explanation": "small set of distinct short values -> custom attribute (enum-like)"
+    },
+    "confirmation": {
+      "target": "custom-attributes.confirmation",
+      "score": 0.5,
+      "explanation": "fallback: custom attribute"
+    },
+    "created_at": {
+      "target": "profile.phone-mobile",
+      "score": 0.97,
+      "explanation": "values look like phone numbers"
+    },
+    "gender": {
+      "target": "custom-attributes.gender",
+      "score": 0.95,
+      "explanation": "small set of distinct short values -> custom attribute (enum-like)"
+    },
+    "disable_auto_group_change": {
+      "target": "custom-attributes.disable_auto_group_change",
+      "score": 0.95,
+      "explanation": "small set of distinct short values -> custom attribute (enum-like)"
+    },
+    "updated_at": {
+      "target": "profile.phone-mobile",
+      "score": 0.97,
+      "explanation": "values look like phone numbers"
+    },
+    "failures_num": {
+      "target": "custom-attributes.failures_num",
+      "score": 0.95,
+      "explanation": "small set of distinct short values -> custom attribute (enum-like)"
+    },
+    "first_failure": {
+      "target": "custom-attributes.first_failure",
+      "score": 0.95,
+      "explanation": "small set of distinct short values -> custom attribute (enum-like)"
+    },
+    "lock_expires": {
+      "target": "custom-attributes.lock_expires",
+      "score": 0.5,
+      "explanation": "fallback: custom attribute"
+    },
+    "reward_update_notification": {
+      "target": "custom-attributes.reward_update_notification",
+      "score": 0.95,
+      "explanation": "small set of distinct short values -> custom attribute (enum-like)"
+    },
+    "reward_warning_notification": {
+      "target": "custom-attributes.reward_warning_notification",
+      "score": 0.95,
+      "explanation": "small set of distinct short values -> custom attribute (enum-like)"
+    },
+    "mobile_no": {
+      "target": "profile.phone-mobile",
+      "score": 0.5,
+      "candidates": [
+        {
+          "target": "profile.phone-mobile",
+          "score": 0.5
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "zoho_id": {
+      "target": "customer-groups.customer-group.group-id",
+      "score": 0.25,
+      "candidates": [
+        {
+          "target": "customer-groups.customer-group.group-id",
+          "score": 0.25
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "countryreg": {
+      "target": "custom-attributes.countryreg",
+      "score": 0.7,
+      "explanation": "address-like name -> fallback heuristic target"
+    },
+    "customer_mobile": {
+      "target": "profile.phone-mobile",
+      "score": 0.5,
+      "candidates": [
+        {
+          "target": "profile.phone-mobile",
+          "score": 0.5
+        },
+        {
+          "target": "customer-groups.customer-group.group-id",
+          "score": 0.25
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "buyer_desk_id": {
+      "target": "customer-groups.customer-group.group-id",
+      "score": 0.25,
+      "candidates": [
+        {
+          "target": "customer-groups.customer-group.group-id",
+          "score": 0.25
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "departments": {
+      "target": "custom-attributes.departments",
+      "score": 0.5,
+      "explanation": "fallback: custom attribute"
+    },
+    "buyer_contact_key": {
+      "target": "custom-attributes.buyer_contact_key",
+      "score": 0.5,
+      "explanation": "fallback: custom attribute"
+    },
+    "password": {
+      "target": "credentials.password",
+      "score": 0.98,
+      "explanation": "keyword exact match -> credentials.password"
+    },
+    "_entity_id": {
+      "target": "customer-groups.customer-group.group-id",
+      "score": 0.25,
+      "candidates": [
+        {
+          "target": "customer-groups.customer-group.group-id",
+          "score": 0.25
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "company": {
+      "target": "custom-attributes.company",
+      "score": 0.5,
+      "explanation": "fallback: custom attribute"
+    },
+    "street": {
+      "target": "addresses.address.address1",
+      "score": 0.8,
+      "explanation": "keyword exact match -> addresses.address.address1"
+    },
+    "city": {
+      "target": "addresses.address.city",
+      "score": 0.8,
+      "explanation": "keyword exact match -> addresses.address.city"
+    },
+    "country_id": {
+      "target": "customer-groups.customer-group.group-id",
+      "score": 0.25,
+      "candidates": [
+        {
+          "target": "customer-groups.customer-group.group-id",
+          "score": 0.25
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "region": {
+      "target": "addresses.address.state-code",
+      "score": 0.8,
+      "explanation": "keyword exact match -> addresses.address.state-code"
+    },
+    "region_id": {
+      "target": "customer-groups.customer-group.group-id",
+      "score": 0.25,
+      "candidates": [
+        {
+          "target": "customer-groups.customer-group.group-id",
+          "score": 0.25
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "postcode": {
+      "target": "addresses.address.postal-code",
+      "score": 0.8,
+      "explanation": "keyword exact match -> addresses.address.postal-code"
+    },
+    "telephone": {
+      "target": "addresses.address.phone",
+      "score": 0.8,
+      "explanation": "keyword exact match -> addresses.address.phone"
+    },
+    "fax": {
+      "target": "custom-attributes.fax",
+      "score": 0.5,
+      "explanation": "fallback: custom attribute"
+    },
+    "vat_id": {
+      "target": "customer-groups.customer-group.group-id",
+      "score": 0.25,
+      "candidates": [
+        {
+          "target": "customer-groups.customer-group.group-id",
+          "score": 0.25
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "vat_is_valid": {
+      "target": "custom-attributes.vat_is_valid",
+      "score": 0.85,
+      "explanation": "looks like an id column -> custom attribute"
+    },
+    "vat_request_id": {
+      "target": "customer-groups.customer-group.group-id",
+      "score": 0.25,
+      "candidates": [
+        {
+          "target": "customer-groups.customer-group.group-id",
+          "score": 0.25
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "vat_request_date": {
+      "target": "custom-attributes.vat_request_date",
+      "score": 0.5,
+      "explanation": "fallback: custom attribute"
+    },
+    "vat_request_success": {
+      "target": "custom-attributes.vat_request_success",
+      "score": 0.5,
+      "explanation": "fallback: custom attribute"
+    },
+    "gstin": {
+      "target": "custom-attributes.gstin",
+      "score": 0.5,
+      "explanation": "fallback: custom attribute"
+    },
+    "is_billing": {
+      "target": "custom-attributes.is_billing",
+      "score": 0.5,
+      "explanation": "fallback: custom attribute"
+    },
+    "books_shipping_address_id": {
+      "target": "customer-groups.customer-group.group-id",
+      "score": 0.25,
+      "candidates": [
+        {
+          "target": "customer-groups.customer-group.group-id",
+          "score": 0.25
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "books_billing_address_id": {
+      "target": "customer-groups.customer-group.group-id",
+      "score": 0.25,
+      "candidates": [
+        {
+          "target": "customer-groups.customer-group.group-id",
+          "score": 0.25
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "is_save": {
+      "target": "custom-attributes.is_save",
+      "score": 0.5,
+      "explanation": "fallback: custom attribute"
+    },
+    "shipping_address_type": {
+      "target": "custom-attributes.shipping_address_type",
+      "score": 0.7,
+      "explanation": "address-like name -> fallback heuristic target"
+    },
+    "entity_name": {
+      "target": "profile.first-name",
+      "score": 0.5,
+      "candidates": [
+        {
+          "target": "profile.first-name",
+          "score": 0.5
+        },
+        {
+          "target": "profile.second-name",
+          "score": 0.5
+        },
+        {
+          "target": "profile.last-name",
+          "score": 0.5
+        },
+        {
+          "target": "profile.company-name",
+          "score": 0.5
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "is_active": {
+      "target": "custom-attributes.is_active",
+      "score": 0.5,
+      "explanation": "fallback: custom attribute"
+    },
+    "credit_db_id": {
+      "target": "customer-groups.customer-group.group-id",
+      "score": 0.25,
+      "candidates": [
+        {
+          "target": "customer-groups.customer-group.group-id",
+          "score": 0.25
+        }
+      ],
+      "explanation": "embeddings suggestion"
+    },
+    "_address_default_billing_": {
+      "target": "custom-attributes._address_default_billing_",
+      "score": 0.7,
+      "explanation": "address-like name -> fallback heuristic target"
+    },
+    "_address_default_shipping_": {
+      "target": "custom-attributes._address_default_shipping_",
+      "score": 0.7,
+      "explanation": "address-like name -> fallback heuristic target"
+    }
+  },
+  "moved_to_custom_attributes": {},
+  "mapping_sources": {
+    "email": [],
+    "_website": [],
+    "_store": [],
+    "website_id": [],
+    "store_id": [],
+    "created_in": [],
+    "prefix": [],
+    "firstname": [],
+    "middlename": [],
+    "lastname": [],
+    "suffix": [],
+    "group_id": [],
+    "dob": [],
+    "password_hash": [],
+    "rp_token": [],
+    "rp_token_created_at": [],
+    "taxvat": [],
+    "confirmation": [],
+    "created_at": [],
+    "gender": [],
+    "disable_auto_group_change": [],
+    "updated_at": [],
+    "failures_num": [],
+    "first_failure": [],
+    "lock_expires": [],
+    "reward_update_notification": [],
+    "reward_warning_notification": [],
+    "mobile_no": [],
+    "zoho_id": [],
+    "countryreg": [],
+    "customer_mobile": [],
+    "buyer_desk_id": [],
+    "departments": [],
+    "buyer_contact_key": [],
+    "password": [],
+    "_entity_id": [],
+    "company": [],
+    "street": [],
+    "city": [],
+    "country_id": [],
+    "region": [],
+    "region_id": [],
+    "postcode": [],
+    "telephone": [],
+    "fax": [],
+    "vat_id": [],
+    "vat_is_valid": [],
+    "vat_request_id": [],
+    "vat_request_date": [],
+    "vat_request_success": [],
+    "gstin": [],
+    "is_billing": [],
+    "books_shipping_address_id": [],
+    "books_billing_address_id": [],
+    "is_save": [],
+    "shipping_address_type": [],
+    "entity_name": [],
+    "is_active": [],
+    "credit_db_id": [],
+    "_address_default_billing_": [],
+    "_address_default_shipping_": []
+  }
+}
